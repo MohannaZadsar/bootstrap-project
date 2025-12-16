@@ -1,0 +1,130 @@
+:root{
+--my-Body:#f0f2f5;
+--my-text:#1c1e21;
+--my-footer-text:#8a8d91;
+--my-color-blue:#1877f2;
+--my-color-blue-hover:#365899;
+--my-color-green:#36a420;
+--my-color-green-hover:#42b72a;
+
+}
+ @font-face {
+font-family: "yekan";
+src: url("/font/Yekan.eot");
+src: url("/font/Yekan.woff") format("woff"),
+ url("/font/Yekan.ttf") format("ttf");
+
+}
+*{
+    font-family: "yekan";
+}
+body{
+background-color:var(--my-Body);
+text-align: right;
+
+
+}
+h1,h2,h3,h4,h5,h6{
+    color: var(--my-text);
+
+}
+p{
+    color: var(--my-text);
+}
+.my-blue-button{
+    padding: 12px 5px ;
+    border-radius: 15px;
+    border:1px solid var(--my-color-blue);
+    background-color: var(--my-color-blue);
+    color: var(--my-Body);
+}
+.my-blue-button:hover{
+    background-color: var(--my-color-blue-hover);
+}
+.my-green-button{
+    padding: 12px 5px ;
+    border-radius: 15px;
+    border:1px solid var(--my-color-green);
+    background-color: var(--my-color-green);
+    color: var(--my-Body);
+}
+.my-green-button:hover{
+    background-color: var(--my-color-green-hover);
+}
+a{
+    text-decoration: none;
+}
+.img-logo{ 
+    height: 70px;
+
+}
+.my-text-blue{
+    color:var(--my-color-blue) !important;
+}
+.my-text-green{
+        color:var(--my-color-green) !important;
+       
+}
+.img-drop-basket{
+    height: 50px;
+
+}
+.dropdown-navbar{
+    width: 500px;
+}
+.navbar-nav li a.active{
+    color: var(--my-color-green) !important;
+    border-bottom: 2px solid var(--my-color-green) !important;
+}
+
+.navbar-nav li a{
+    border-bottom: 2px solid transparent;
+}
+
+.navbar-nav li a:hover{
+        color: var(--my-color-green-hover) !important;
+    border-bottom: 2px solid var(--my-color-green-hover) !important;
+}
+
+.fasele{
+    width:100% ;
+    height: 30px;
+}
+.button-slider{
+     width: auto !important;
+     height: auto !important;
+     text-indent: 0 !important; 
+    padding: 3px 14px !important;
+    font-size: 12px;
+    border-radius: 11px;
+}
+.img-slider-two{
+    cursor: pointer;
+}
+.img-gallery{
+    cursor: zoom-in;
+}
+.img-slider-product{
+    height: 80px;
+}
+.carousel-control-next,.carousel-control-prev{
+    width: 10% !important;
+}
+@media(max-width:767px){
+
+    .dropdown-navbar{
+    width: 200px;
+    }
+
+    .fasele{
+    width:100% ;
+    height: 15px;
+}
+
+}
+@media(max-width:410px){
+    .img-logo{ 
+    width: 120px;
+
+}
+}
