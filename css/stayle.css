@@ -110,6 +110,31 @@ a{
 .carousel-control-next,.carousel-control-prev{
     width: 10% !important;
 }
+.img-bg-news{
+    height: 250px ;
+}
+.a-footer{
+    color: var(--my-text);
+}
+.a-footer:hover{
+    color: var(--my-footer-text);
+}
+.text-purple{
+    color: purple;
+}
+.footer-about{
+    background-color:var(--my-Body) ;
+   
+}
+.footer-about p{
+    color: var(--my-text);
+}
+.footer-about a{
+    color: var(--my-footer-text);
+}
+.footer-about a:hover{
+    color: var(--my-color-blue);
+}
 @media(max-width:767px){
 
     .dropdown-navbar{
