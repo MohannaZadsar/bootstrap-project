@@ -18,3 +18,27 @@ document.addEventListener('click',function(e){
     }
 })
 
+// input price change
+function changeMin(){
+  var val = document.getElementById("customRange1").value;
+  document.getElementById("minPrice").innerHTML=separate(val) + " تومان";
+}
+
+function changeMax(){
+  var val = document.getElementById("customRange2").value;
+  document.getElementById("maxPrice").innerHTML=separate(val) + " تومان";
+}
+
+// جدا کردن 3 رقم 
+function separate(Number) 
+{
+Number+= '';
+Number= Number.replace(',', '');
+x = Number.split('.');
+y = x[0];
+z= x.length > 1 ? '.' + x[1] : '';
+var rgx = /(\d+)(\d{3})/;
+while (rgx.test(y))
+y= y.replace(rgx, '$1' + ',' + '$2');
+return y+ z;
+}
