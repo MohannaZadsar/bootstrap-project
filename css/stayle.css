@@ -155,7 +155,10 @@ a{
   clip-path: polygon(0 100%, 50% 0, 100% 100%);
 }
 .bg-footer{
-    background-color:#583101 ;
+    background-color:#58310173 ;
+}
+.bg-header{
+    background-color:rgba(88, 49, 1, 0.938) ;
 }
 @media(max-width:767px){
 
